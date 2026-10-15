@@ -163,7 +163,7 @@
     },
     {
       "sheetName": "건강_간편",
-      "gaName": "라이프앤리치(GT)",
+      "gaName": "라이프앤리치",
       "totalPerformanceThousandKrw": 167.675
     },
     {
@@ -4503,7 +4503,7 @@
     },
     {
       "sheetName": "보장성",
-      "gaName": "라이프앤리치(GT)",
+      "gaName": "라이프앤리치",
       "totalPerformanceThousandKrw": 246.954
     },
     {
@@ -4618,7 +4618,7 @@
     },
     {
       "sheetName": "보장성",
-      "gaName": "미소",
+      "gaName": "미소보험대리점",
       "totalPerformanceThousandKrw": 31.172
     },
     {
@@ -6013,7 +6013,7 @@
     },
     {
       "sheetName": "월초",
-      "gaName": "라이프앤리치(GT)",
+      "gaName": "라이프앤리치",
       "totalPerformanceThousandKrw": 246.954
     },
     {
@@ -6128,7 +6128,7 @@
     },
     {
       "sheetName": "월초",
-      "gaName": "미소",
+      "gaName": "미소보험대리점",
       "totalPerformanceThousandKrw": 31.172
     },
     {
@@ -7538,7 +7538,7 @@
     },
     {
       "sheetName": "치매",
-      "gaName": "라이프앤리치(GT)",
+      "gaName": "라이프앤리치",
       "totalPerformanceThousandKrw": 79.279
     },
     {
@@ -7603,7 +7603,7 @@
     },
     {
       "sheetName": "치매",
-      "gaName": "미소",
+      "gaName": "미소보험대리점",
       "totalPerformanceThousandKrw": 31.172
     },
     {

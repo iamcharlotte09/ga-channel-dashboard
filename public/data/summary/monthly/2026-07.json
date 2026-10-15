@@ -163,7 +163,7 @@
     },
     {
       "sheetName": "건강_간편",
-      "gaName": "라이프앤리치(GT)",
+      "gaName": "라이프앤리치",
       "totalPerformanceThousandKrw": 85.252
     },
     {
@@ -888,7 +888,7 @@
     },
     {
       "sheetName": "건강_일반",
-      "gaName": "라이프앤리치(GT)",
+      "gaName": "라이프앤리치",
       "totalPerformanceThousandKrw": 251.9
     },
     {
@@ -3933,7 +3933,7 @@
     },
     {
       "sheetName": "변액저축",
-      "gaName": "에이펙스에셋",
+      "gaName": "에이펙스에셋보험대리점",
       "totalPerformanceThousandKrw": 42000.0
     },
     {
@@ -4318,7 +4318,7 @@
     },
     {
       "sheetName": "보장성",
-      "gaName": "라이프앤리치(GT)",
+      "gaName": "라이프앤리치",
       "totalPerformanceThousandKrw": 513.565
     },
     {
@@ -4428,7 +4428,7 @@
     },
     {
       "sheetName": "보장성",
-      "gaName": "미소",
+      "gaName": "미소보험대리점",
       "totalPerformanceThousandKrw": 397.934
     },
     {
@@ -5753,7 +5753,7 @@
     },
     {
       "sheetName": "월초",
-      "gaName": "라이프앤리치(GT)",
+      "gaName": "라이프앤리치",
       "totalPerformanceThousandKrw": 513.565
     },
     {
@@ -5868,7 +5868,7 @@
     },
     {
       "sheetName": "월초",
-      "gaName": "미소",
+      "gaName": "미소보험대리점",
       "totalPerformanceThousandKrw": 397.934
     },
     {
@@ -6183,7 +6183,7 @@
     },
     {
       "sheetName": "월초",
-      "gaName": "에이펙스에셋",
+      "gaName": "에이펙스에셋보험대리점",
       "totalPerformanceThousandKrw": 46297.536
     },
     {
@@ -6928,7 +6928,7 @@
     },
     {
       "sheetName": "일반저축",
-      "gaName": "에이펙스에셋",
+      "gaName": "에이펙스에셋보험대리점",
       "totalPerformanceThousandKrw": 4297.536
     },
     {
@@ -7253,7 +7253,7 @@
     },
     {
       "sheetName": "치매",
-      "gaName": "라이프앤리치(GT)",
+      "gaName": "라이프앤리치",
       "totalPerformanceThousandKrw": 176.413
     },
     {
