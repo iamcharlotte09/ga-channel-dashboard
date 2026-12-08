@@ -3788,13 +3788,13 @@
     },
     {
       "sheetName": "단기납",
-      "gaName": "제이앤굿종합법인",
-      "totalPerformanceThousandKrw": 2010.19
+      "gaName": "제이에스에셋보험대리점",
+      "totalPerformanceThousandKrw": 987.0
     },
     {
       "sheetName": "단기납",
-      "gaName": "제이에스에셋보험대리점",
-      "totalPerformanceThousandKrw": 987.0
+      "gaName": "주)제이앤굿종합법인보험대리점",
+      "totalPerformanceThousandKrw": 2010.19
     },
     {
       "sheetName": "단기납",
@@ -5338,11 +5338,6 @@
     },
     {
       "sheetName": "보장성",
-      "gaName": "제이앤굿종합법인",
-      "totalPerformanceThousandKrw": 2010.19
-    },
-    {
-      "sheetName": "보장성",
       "gaName": "제이에스에셋보험대리점",
       "totalPerformanceThousandKrw": 987.0
     },
@@ -5350,6 +5345,11 @@
       "sheetName": "보장성",
       "gaName": "제일법인보험대리점",
       "totalPerformanceThousandKrw": 904.562
+    },
+    {
+      "sheetName": "보장성",
+      "gaName": "주)제이앤굿종합법인보험대리점",
+      "totalPerformanceThousandKrw": 2010.19
     },
     {
       "sheetName": "보장성",
@@ -6903,11 +6903,6 @@
     },
     {
       "sheetName": "월초",
-      "gaName": "제이앤굿종합법인",
-      "totalPerformanceThousandKrw": 2010.19
-    },
-    {
-      "sheetName": "월초",
       "gaName": "제이에스에셋보험대리점",
       "totalPerformanceThousandKrw": 2987.0
     },
@@ -6915,6 +6910,11 @@
       "sheetName": "월초",
       "gaName": "제일법인보험대리점",
       "totalPerformanceThousandKrw": 904.562
+    },
+    {
+      "sheetName": "월초",
+      "gaName": "주)제이앤굿종합법인보험대리점",
+      "totalPerformanceThousandKrw": 2010.19
     },
     {
       "sheetName": "월초",

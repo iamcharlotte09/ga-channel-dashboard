@@ -5328,11 +5328,6 @@
     },
     {
       "sheetName": "보장성",
-      "gaName": "제이앤굿종합법인",
-      "totalPerformanceThousandKrw": 49.635
-    },
-    {
-      "sheetName": "보장성",
       "gaName": "제일법인보험대리점",
       "totalPerformanceThousandKrw": 558.418
     },
@@ -5345,6 +5340,11 @@
       "sheetName": "보장성",
       "gaName": "종신복지",
       "totalPerformanceThousandKrw": 26.0
+    },
+    {
+      "sheetName": "보장성",
+      "gaName": "주)제이앤굿종합법인보험대리점",
+      "totalPerformanceThousandKrw": 49.635
     },
     {
       "sheetName": "보장성",
@@ -6988,11 +6988,6 @@
     },
     {
       "sheetName": "월초",
-      "gaName": "제이앤굿종합법인",
-      "totalPerformanceThousandKrw": 49.635
-    },
-    {
-      "sheetName": "월초",
       "gaName": "제이에스에셋보험대리점",
       "totalPerformanceThousandKrw": 1837.89
     },
@@ -7010,6 +7005,11 @@
       "sheetName": "월초",
       "gaName": "종신복지",
       "totalPerformanceThousandKrw": 328.0
+    },
+    {
+      "sheetName": "월초",
+      "gaName": "주)제이앤굿종합법인보험대리점",
+      "totalPerformanceThousandKrw": 49.635
     },
     {
       "sheetName": "월초",
@@ -8183,7 +8183,7 @@
     },
     {
       "sheetName": "치매",
-      "gaName": "제이앤굿종합법인",
+      "gaName": "주)제이앤굿종합법인보험대리점",
       "totalPerformanceThousandKrw": 49.635
     },
     {

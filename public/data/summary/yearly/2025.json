@@ -1058,11 +1058,6 @@
     },
     {
       "sheetName": "건강_간편",
-      "gaName": "제이앤굿종합법인",
-      "totalPerformanceThousandKrw": 351.384
-    },
-    {
-      "sheetName": "건강_간편",
       "gaName": "제일법인보험대리점",
       "totalPerformanceThousandKrw": 687.013
     },
@@ -1070,6 +1065,11 @@
       "sheetName": "건강_간편",
       "gaName": "제티아이",
       "totalPerformanceThousandKrw": 1411.574
+    },
+    {
+      "sheetName": "건강_간편",
+      "gaName": "주)제이앤굿종합법인보험대리점",
+      "totalPerformanceThousandKrw": 351.384
     },
     {
       "sheetName": "건강_간편",
@@ -8628,11 +8628,6 @@
     },
     {
       "sheetName": "보장성",
-      "gaName": "제이앤굿종합법인",
-      "totalPerformanceThousandKrw": 771.063
-    },
-    {
-      "sheetName": "보장성",
       "gaName": "제이에스에셋보험대리점",
       "totalPerformanceThousandKrw": 65193.054
     },
@@ -8650,6 +8645,11 @@
       "sheetName": "보장성",
       "gaName": "종신복지",
       "totalPerformanceThousandKrw": 292.0
+    },
+    {
+      "sheetName": "보장성",
+      "gaName": "주)제이앤굿종합법인보험대리점",
+      "totalPerformanceThousandKrw": 771.063
     },
     {
       "sheetName": "보장성",
@@ -9623,7 +9623,7 @@
     },
     {
       "sheetName": "상속",
-      "gaName": "제이앤굿종합법인",
+      "gaName": "주)제이앤굿종합법인보험대리점",
       "totalPerformanceThousandKrw": 230.0
     },
     {
@@ -11288,11 +11288,6 @@
     },
     {
       "sheetName": "월초",
-      "gaName": "제이앤굿종합법인",
-      "totalPerformanceThousandKrw": 1665.738
-    },
-    {
-      "sheetName": "월초",
       "gaName": "제이에스에셋보험대리점",
       "totalPerformanceThousandKrw": 107149.804
     },
@@ -11310,6 +11305,11 @@
       "sheetName": "월초",
       "gaName": "종신복지",
       "totalPerformanceThousandKrw": 2240.0
+    },
+    {
+      "sheetName": "월초",
+      "gaName": "주)제이앤굿종합법인보험대리점",
+      "totalPerformanceThousandKrw": 1665.738
     },
     {
       "sheetName": "월초",
@@ -12338,13 +12338,13 @@
     },
     {
       "sheetName": "일반저축",
-      "gaName": "제이앤굿종합법인",
-      "totalPerformanceThousandKrw": 1000.0
+      "gaName": "제이에스에셋보험대리점",
+      "totalPerformanceThousandKrw": 30618.17
     },
     {
       "sheetName": "일반저축",
-      "gaName": "제이에스에셋보험대리점",
-      "totalPerformanceThousandKrw": 30618.17
+      "gaName": "주)제이앤굿종합법인보험대리점",
+      "totalPerformanceThousandKrw": 1000.0
     },
     {
       "sheetName": "일반저축",
@@ -13138,7 +13138,7 @@
     },
     {
       "sheetName": "치매",
-      "gaName": "제이앤굿종합법인",
+      "gaName": "주)제이앤굿종합법인보험대리점",
       "totalPerformanceThousandKrw": 49.635
     },
     {
